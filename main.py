@@ -37,7 +37,7 @@ def main():
             view_pending_tasks()
 
         elif choice == "4":
-            progress = calculate_progress
+            progress = calculate_progress()
             print(f"Task Progress: {progress:.2f}%")
 
         elif choice == "5":
